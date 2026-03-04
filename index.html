@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Miguel 🌿 | Meu Jardim Digital</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        }
+        .hero-bg {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), 
+                              url('https://picsum.photos/id/1015/1920/1080');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-emerald-50 text-emerald-950">
+
+    <!-- Navbar -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <span class="text-4xl">🌱</span>
+                <h1 class="text-3xl font-bold tracking-tight text-emerald-700">Miguel</h1>
+            </div>
+            
+            <div class="hidden md:flex items-center gap-10 text-lg font-medium">
+                <a href="#inicio" class="hover:text-emerald-600 transition-colors">Início</a>
+                <a href="#sobre" class="hover:text-emerald-600 transition-colors">Sobre</a>
+                <a href="#projetos" class="hover:text-emerald-600 transition-colors">Projetos</a>
+                <a href="#contato" class="hover:text-emerald-600 transition-colors">Contato</a>
+            </div>
+            
+            <a href="https://github.com" target="_blank"
+               class="px-6 py-2.5 bg-emerald-700 text-white font-semibold rounded-2xl hover:bg-emerald-800 transition">
+                Ver no GitHub
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero com imagem de planta grande -->
+    <header id="inicio" class="hero-bg h-screen flex items-center justify-center text-white">
+        <div class="text-center max-w-4xl px-6 z-10">
+            <p class="text-emerald-300 text-2xl mb-4 font-light tracking-[4px]">CURITIBA • 2026</p>
+            <h1 class="text-6xl md:text-7xl font-bold leading-none mb-6">
+                Olá, eu sou o Miguel!<br>
+                <span class="text-emerald-300">Bem-vindo ao meu jardim digital 🌿</span>
+            </h1>
+            <p class="text-2xl md:text-3xl mb-12 max-w-2xl mx-auto">
+                Um site simples, bonito e cheio de verde feito com muito carinho no GitHub Pages
+            </p>
+            <a href="#sobre" 
+               class="inline-block bg-white text-emerald-800 hover:bg-emerald-100 font-semibold text-xl px-12 py-5 rounded-3xl transition-all hover:scale-105">
+                Conhecer mais →
+            </a>
+        </div>
+    </header>
+
+    <!-- Sobre -->
+    <section id="sobre" class="py-28 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div>
+                    <span class="inline-block px-4 py-1 bg-emerald-100 text-emerald-700 font-medium rounded-full text-sm mb-6">QUEM SOU EU</span>
+                    <h2 class="text-5xl font-bold leading-tight mb-8">
+                        Miguel de Curitiba,<br>
+                        apaixonado por código e por plantas
+                    </h2>
+                    <div class="space-y-6 text-xl text-gray-700">
+                        <p>
+                            Esse é meu primeiro site publicado no GitHub Pages. 
+                            Decidi deixar ele com um toque verde porque amo plantas e natureza.
+                        </p>
+                        <p>
+                            Aqui você vai encontrar um pouco de mim, meus projetos e minha coleção de monstera, samambaias e tudo que cresce bonito.
+                        </p>
+                    </div>
+                    
+                    <div class="mt-12 flex gap-4">
+                        <a href="#" class="flex-1 bg-emerald-700 text-white text-center py-4 rounded-2xl font-semibold hover:bg-emerald-800 transition">
+                            Instagram
+                        </a>
+                        <a href="#" class="flex-1 border-2 border-emerald-700 text-emerald-700 text-center py-4 rounded-2xl font-semibold hover:bg-emerald-50 transition">
+                            WhatsApp
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Imagem extra de planta -->
+                <div class="relative">
+                    <img src="https://picsum.photos/id/133/700/700" 
+                         alt="Planta verde exuberante - Monstera"
+                         class="rounded-3xl shadow-2xl w-full">
+                    <div class="absolute -bottom-6 -right-6 bg-white px-8 py-4 rounded-3xl shadow-xl text-center">
+                        <p class="text-5xl">🌿</p>
+                        <p class="font-medium text-emerald-700">Minha monstera favorita</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projetos -->
+    <section id="projetos" class="py-28 bg-emerald-100">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-center text-5xl font-bold mb-16">Projetos com um toque verde</h2>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-xl hover:shadow-2xl transition">
+                    <img src="https://picsum.photos/id/1015/600/400" 
+                         alt="Site com planta"
+                         class="w-full h-64 object-cover">
+                    <div class="p-8">
+                        <h3 class="font-bold text-2xl mb-3">Este site aqui</h3>
+                        <p class="text-gray-600">Feito em menos de 10 minutos com HTML + Tailwind. Totalmente responsivo!</p>
+                    </div>
+                </div>
+                
+                <!-- Card 2 -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-xl hover:shadow-2xl transition">
+                    <img src="https://picsum.photos/id/201/600/400" 
+                         alt="Planta em vaso"
+                         class="w-full h-64 object-cover">
+                    <div class="p-8">
+                        <h3 class="font-bold text-2xl mb-3">Catálogo de Plantas</h3>
+                        <p class="text-gray-600">Em breve: site para minha coleção de plantas de interior.</p>
+                    </div>
+                </div>
+                
+                <!-- Card 3 -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-xl hover:shadow-2xl transition">
+                    <img src="https://picsum.photos/id/251/600/400" 
+                         alt="Natureza"
+                         class="w-full h-64 object-cover">
+                    <div class="p-8">
+                        <h3 class="font-bold text-2xl mb-3">Mais projetos</h3>
+                        <p class="text-gray-600">Em breve mais coisas legais aqui. Fica de olho!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="py-28 bg-white">
+        <div class="max-w-3xl mx-auto text-center px-6">
+            <h2 class="text-5xl font-bold mb-8">Quer conversar sobre código ou plantas?</h2>
+            <p class="text-2xl text-gray-600 mb-12">
+                Me manda mensagem que eu respondo rapidinho 🌱
+            </p>
+            
+            <div class="flex flex-wrap justify-center gap-8 text-6xl mb-16">
+                <a href="#" class="hover:scale-110 transition">📸</a>
+                <a href="#" class="hover:scale-110 transition">📧</a>
+                <a href="#" class="hover:scale-110 transition">💬</a>
+            </div>
+            
+            <p class="text-emerald-600 text-lg">
+                Feito com muito carinho em Curitiba • 2026
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-emerald-950 text-emerald-300 py-12">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <p class="text-sm">© Miguel - Site hospedado no GitHub Pages</p>
+            <p class="text-xs mt-3">Imagens de exemplo via Picsum (você pode trocar por suas próprias)</p>
+        </div>
+    </footer>
+
+</body>
+</html>
